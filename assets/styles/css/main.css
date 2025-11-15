@@ -68,33 +68,6 @@ textarea {
   gap: 30px;
   margin-top: 50px;
 }
-.form_box .form_left h2 {
-  font-size: 56px;
-  width: 500px;
-  color: var(--color-extra-dark);
-}
-.form_box .form_left p {
-  width: 500px;
-  font-size: 18px;
-  font-weight: 400;
-  color: var(--color-dark);
-  line-height: 26px;
-  text-align: justify;
-}
-.form_box .form_left button {
-  width: 200px;
-  height: 50px;
-  background: var(--color-extra-dark);
-  color: var(--text-on-primary);
-  font-size: 18px;
-  font-weight: 700;
-  margin-top: 30px;
-  transition: 0.5s ease;
-}
-.form_box .form_left button:hover {
-  background: var(--color-secondary);
-  color: var(--color-extra-dark);
-}
 
 .form_card {
   width: 400px;
@@ -157,8 +130,8 @@ textarea {
   margin-top: 50px;
 }
 .form_card .btn_save {
-  width: 250px;
-  height: 50px;
+  width: 150px;
+  height: 30px;
   font-size: 15px;
   font-weight: 700;
   background: var(--color-primary);
@@ -168,4 +141,36 @@ textarea {
 .form_card .btn_save:hover {
   background: var(--color-dark);
   color: var(--color-primary);
+}
+.form_card .btn_clear {
+  width: 150px;
+  height: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--color-primary);
+  color: var(--color-extra-dark);
+  transition: 0.5s ease;
+}
+.form_card .btn_clear:hover {
+  background: var(--color-dark);
+  color: var(--color-primary);
+}
+
+.form_left {
+  width: 400px;
+  height: 700px;
+  background: var(--color-extra-dark);
+  color: var(--text-on-primary);
+  padding: 50px;
+}
+.form_left p {
+  color: var(--muted);
+  font-weight: 300;
+  font-size: 14px;
+}
+.form_left h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 500;
+  color: var(--muted);
 }/*# sourceMappingURL=main.css.map */

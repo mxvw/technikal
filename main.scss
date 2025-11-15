@@ -76,36 +76,6 @@ textarea {
     justify-content: space-between;
     gap: 30px;
     margin-top: 50px;
-
-    .form_left {
-        h2 {
-            font-size: 56px;
-            width: 500px;
-            color: var(--color-extra-dark);
-        }
-        p {
-            width: 500px;
-            font-size: 18px;
-            font-weight: 400;
-            color: var(--color-dark);
-            line-height: 26px;
-            text-align: justify;
-        }
-        button {
-            width: 200px;
-            height: 50px;
-            background: var(--color-extra-dark);
-            color: var(--text-on-primary);
-            font-size: 18px;
-            font-weight: 700;
-            margin-top: 30px;
-            transition: .5s ease;
-        }
-        button:hover {
-            background: var(--color-secondary);
-            color: var(--color-extra-dark);
-        }
-    }
 }
 
 .form_card {
@@ -178,8 +148,8 @@ textarea {
         margin-top: 50px;
 
         &_save {
-            width: 250px;
-            height: 50px;
+            width: 150px;
+            height: 30px;
             font-size: 15px;
             font-weight: 700;
             background: var(--color-primary);
@@ -191,5 +161,39 @@ textarea {
             background: var(--color-dark);
             color: var(--color-primary);
         }
+
+        &_clear {
+            width: 150px;
+            height: 30px;
+            font-size: 15px;
+            font-weight: 700;
+            background: var(--color-primary);
+            color: var(--color-extra-dark);
+            transition: .5s ease;
+        }
+
+        &_clear:hover {
+            background: var(--color-dark);
+            color: var(--color-primary);
+        }
+    }
+}
+
+.form_left {
+    width: 400px;
+    height: 700px;
+    background: var(--color-extra-dark);
+    color: var(--text-on-primary);
+    padding: 50px;
+    p {
+        color: var(--muted);
+        font-weight: 300;
+        font-size: 14px;
+    }
+    h2 {
+        text-align: center;
+        font-size: 30px;
+        font-weight: 500;
+        color: var(--muted);
     }
 }
